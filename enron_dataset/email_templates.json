@@ -1,0 +1,163 @@
+{
+  "greeting": [
+    "Hello {name},",
+    "Hi {name},",
+    "Dear {name},",
+    "Hey {name},",
+    "Greetings {name},",
+    "Good day {name},",
+    "Hi there {name},",
+    "Hello and welcome {name},",
+    "Hope you’re doing well, {name},",
+    "Hi {name}, hope all is good!"
+  ],
+  "sign_off": [
+    "Best regards,",
+    "Sincerely,",
+    "Kind regards,",
+    "Warm regards,",
+    "Thanks,",
+    "Cheers,",
+    "With appreciation,",
+    "Yours truly,",
+    "All the best,",
+    "Respectfully,"
+  ],
+  "polite_request": [
+    "Could you please {action}?",
+    "I would appreciate it if you could {action}.",
+    "Can you kindly {action}?",
+    "Would you mind {action}?",
+    "Please {action} at your earliest convenience.",
+    "It would be great if you could {action}.",
+    "I kindly request you to {action}.",
+    "Would appreciate your help to {action}.",
+    "Please consider {action}.",
+    "Hoping you can {action}."
+  ],
+  "polite_suggestion": [
+    "I suggest that we {suggestion}.",
+    "It might be a good idea to {suggestion}.",
+    "Perhaps we could {suggestion}.",
+    "I recommend {suggestion}.",
+    "Consider {suggestion}.",
+    "We might want to {suggestion}.",
+    "One option is to {suggestion}.",
+    "It may help to {suggestion}.",
+    "I propose we {suggestion}.",
+    "You could {suggestion}."
+  ],
+  "apology": [
+    "I apologize for {issue}.",
+    "Sorry for any inconvenience caused by {issue}.",
+    "Please accept my apologies regarding {issue}.",
+    "We regret the issue of {issue}.",
+    "Apologies for {issue}.",
+    "I am sorry about {issue}.",
+    "My sincere apologies for {issue}.",
+    "We apologize for the inconvenience caused by {issue}.",
+    "Regret the trouble regarding {issue}.",
+    "I want to apologize for {issue}."
+  ],
+  "thank_you": [
+    "Thank you for {action}.",
+    "I appreciate your help with {action}.",
+    "Thanks for {action}.",
+    "Many thanks for {action}.",
+    "Thanks a lot for {action}.",
+    "Much appreciated for {action}.",
+    "Grateful for {action}.",
+    "Thank you so much for {action}.",
+    "Thanks kindly for {action}.",
+    "I am thankful for {action}."
+  ],
+  "paraphrase_template": [
+    "In other words, {text}.",
+    "To rephrase, {text}.",
+    "Another way to say it: {text}.",
+    "Simply put, {text}.",
+    "Put differently, {text}.",
+    "This means: {text}.",
+    "You could also say: {text}.",
+    "Reworded: {text}.",
+    "To put it another way: {text}.",
+    "Stated differently: {text}."
+  ],
+  "intent_responses": {
+    "greeting": [
+      "Hello {name}, hope you are doing well!",
+      "Hi {name}, nice to connect with you.",
+      "Dear {name}, hope you’re having a good day.",
+      "Hey {name}, hope everything’s fine!",
+      "Greetings {name}, hope you’re doing great.",
+      "Hi {name}, hope your day is going well.",
+      "Hello {name}, good to see your message.",
+      "Hey {name}, hope all is well with you.",
+      "Hi {name}, nice to hear from you.",
+      "Dear {name}, hope things are good!"
+    ],
+    "request": [
+      "Could you please {action}?",
+      "I would appreciate it if you could {action}.",
+      "Can you kindly {action}?",
+      "Would you mind {action}?",
+      "Please {action} at your earliest convenience.",
+      "It would be great if you could {action}.",
+      "I kindly request you to {action}.",
+      "Would appreciate your help to {action}.",
+      "Please consider {action}.",
+      "Hoping you can {action}."
+    ],
+    "information": [
+      "Here is the information you requested.",
+      "Providing the details as discussed.",
+      "This is the information you asked for.",
+      "Attached are the relevant details.",
+      "Below are the requested details.",
+      "Sharing the information you might need.",
+      "Please find the details below.",
+      "Following up on the information you requested.",
+    "I wanted to share additional details regarding this."
+
+    ],
+    "complaint": [
+      "I am concerned about {issue}.",
+      "We have an issue regarding {issue}.",
+      "Please address the problem of {issue} as soon as possible.",
+      "I am writing to complain about {issue}.",
+      "There is a concern regarding {issue}.",
+      "We are facing a problem with {issue}.",
+      "Kindly look into {issue} at the earliest.",
+      "The issue of {issue} needs attention.",
+      "I would like to report a problem: {issue}.",
+      "Please resolve the matter concerning {issue}.",
+      "Dear {name},\n\nI am writing to express my concern regarding {issue}. I would appreciate it if you could look into this matter and provide a resolution at the earliest.\n\nBest regards,\n{name}",
+      "Hi {name},\n\nI’m disappointed with the recent experience regarding {issue}. Kindly address this issue as soon as possible.\n\nWarm regards,\n{name}",
+      "Hello {name},\n\nThis is to inform you that {issue} has caused inconvenience. Please review and take necessary action.\n\nSincerely,\n{name}",
+      "Dear {name},\n\nI am writing to express my concern regarding {issue}. I would appreciate it if you could look into this matter and provide a resolution at the earliest.\n\nBest regards,",
+      "Hi {name},\n\nI’m disappointed with the recent experience regarding {issue}. Kindly address this issue as soon as possible.\n\nWarm regards,",
+      "Hello {name},\n\nThis is to inform you that {issue} has caused inconvenience. Please review and take necessary action.\n\nSincerely,",
+      "Dear {name},\n\nI wanted to bring to your attention that {issue} has not been resolved. Could you please update me on the status?\n\nBest regards,",
+      "Hi {name},\n\nThere seems to be an issue with {issue}. I hope this can be resolved quickly.\n\nKind regards,"     
+    ],
+    "apology": [
+      "I’m truly sorry for the inconvenience caused.",
+      "Please accept my sincere apologies for the issue.",
+      "I regret any trouble caused earlier.",
+      "Apologies for the misunderstanding.",
+      "Sorry for the delay, and thank you for your patience.",
+      "I want to express my apologies and appreciation for your understanding.",
+      "My apologies for any confusion that occurred."
+    ],
+    "other": [
+      "Just sharing a quick update.",
+      "This is a follow-up message.",
+      "Please review the following details.",
+      "Here’s an update for your reference.",
+      "Sharing some relevant information.",
+      "Please note the following.",
+      "A quick note for your attention."
+
+    ]
+  }
+}
